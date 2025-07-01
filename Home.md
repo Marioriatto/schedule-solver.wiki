@@ -1,2 +1,5 @@
 Welcome to the schedule-solver wiki!
-[Description](./Description)
+
+###Index
+
+##2[Description](./Description)
