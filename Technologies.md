@@ -1,5 +1,5 @@
-## Python
+Python
 
-## SQLite3
+SQLite3
 
-## Logic can be migrated to any other programming language
+Logic can be migrated to any other programming language
