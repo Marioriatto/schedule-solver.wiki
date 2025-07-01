@@ -1,4 +1,5 @@
-## This is schedule-solver, a CP algorithm that finds an optimal combination of resources to satisfy a schedule.
+# This is schedule-solver
+### a CP algorithm that finds an optimal combination of resources to satisfy a schedule.
 
 
 
