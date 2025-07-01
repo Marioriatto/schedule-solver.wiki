@@ -1,5 +1,5 @@
-## &nbsp;&nbsp;&nbsp; Welcome to the schedule-solver wiki!
+## &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Welcome to the schedule-solver wiki!
 
-## &nbsp;&nbsp;&nbsp; Index
+## &nbsp; Index
 
 ### [Description](./Description)
