@@ -1,4 +1,4 @@
-<center> # Welcome to the schedule-solver wiki! </center>
+# Welcome to the schedule-solver wiki!
 
 ## &nbsp; Index
 
