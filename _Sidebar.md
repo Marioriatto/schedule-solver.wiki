@@ -1,5 +1,5 @@
-0. [Index](./Home)
+# [Index](./Home)
 
-1. [Description](./Description)
+## 1. [Description](./Description)
 
-2. [Technologies](./Technologies)
+## 2. [Technologies](./Technologies)
