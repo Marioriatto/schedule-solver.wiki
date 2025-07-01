@@ -2,4 +2,4 @@
 
 ### 1. [Description](./Description)
 
-### 2. [Som else]()
+### 2. [Technologies](./Technologies)
