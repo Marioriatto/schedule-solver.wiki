@@ -1,5 +1,3 @@
-# Welcome to the schedule-solver wiki!
-
-## &nbsp; Index
+# Index
 
 ### [Description](./Description)
